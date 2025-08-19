@@ -1,6 +1,7 @@
 {
   "name": "unigit",
-  "version": "0.0.1",
+  "version": "0.0.2",
+  "type": "commonjs",
   "description": "",
   "main": "index.js",
   "bin": {
@@ -14,7 +15,6 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "module",
   "devDependencies": {
     "@biomejs/biome": "2.2.0",
     "@types/node": "^24.3.0",
