@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "bin": {
-    "unigit": "./index.ts"
+    "unigit": "./dist/index.js"
   },
   "scripts": {
     "lint": "npx @biomejs/biome lint --write",
