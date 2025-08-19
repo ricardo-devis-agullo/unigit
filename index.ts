@@ -48,7 +48,8 @@ try {
   mkdirSync(tmpPath, { recursive: true });
 
   execSync(
-    `git clone ${branch ? `-b ${branch}` : ""} --depth=1 ${repo} ${tmpPath}`
+    `git clone ${branch ? `-b ${branch}` : ""} --depth=1 ${repo} ${tmpPath}`,
+    { stdio: ["inherit", "ignore", "inherit"] }
   );
   tryRemove(path.join(tmpPath, ".git"));
 
