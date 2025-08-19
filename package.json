@@ -1,6 +1,6 @@
 {
   "name": "unigit",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "type": "commonjs",
   "description": "",
   "main": "index.js",
